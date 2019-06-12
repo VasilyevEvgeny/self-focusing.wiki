@@ -1,7 +1,9 @@
 Welcome to the self-focusing wiki!
 
-Core:
+**Core**:
 * [Beams](https://github.com/VasilyevEvgeny/self-focusing/wiki/Beams)
 * [Noise](https://github.com/VasilyevEvgeny/self-focusing/wiki/Noise)
 
-Scripts:
+**Scripts**:
+* [Process](https://github.com/VasilyevEvgeny/self-focusing/wiki/Process)
+* [Multimedia](https://github.com/VasilyevEvgeny/self-focusing/wiki/Multimedia)
