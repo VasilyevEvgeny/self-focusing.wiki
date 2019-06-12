@@ -8,6 +8,7 @@ Welcome to the self-focusing wiki!
 **Scripts**:
 * [Process](https://github.com/VasilyevEvgeny/self-focusing/wiki/Process)
 * [Multimedia](https://github.com/VasilyevEvgeny/self-focusing/wiki/Multimedia)
+* [Ring critical power](https://github.com/VasilyevEvgeny/self-focusing/wiki/Ring-critical-power)
 
 **Tests**:
 * [Diffraction](https://github.com/VasilyevEvgeny/self-focusing/wiki/Diffraction)
