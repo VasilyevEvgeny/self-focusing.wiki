@@ -9,4 +9,4 @@ In accordance with the above, the structure of classes of beams is organized as 
 
 ![beam_classes](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/beam/beams.png)
 
-Classes **Beam**, **Beam2D** and **Beam3D** are abstract, classes **BeamX**, **BeamR** and **BeamXY** are directly instantiated.
+Classes **Beam**, **Beam2D** and **Beam3D** are abstract, classes **BeamX**, **BeamR** and **BeamXY** can be directly instantiated.
