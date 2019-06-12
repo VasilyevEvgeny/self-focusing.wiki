@@ -8,3 +8,5 @@ The program allows to simulate the propagation in the medium of beams in differe
 In accordance with the above, the structure of classes of beams is organized as the next:
 
 ![beam_classes](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/beam/beams.png)
+
+Classes **Beam**, **Beam2D** and **Beam3D** are abstract, classes **BeamX**, **BeamR** and **BeamXY** are directly instantiated.
