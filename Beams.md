@@ -1,7 +1,6 @@
-
 [<< Back to Home](https://github.com/VasilyevEvgeny/self-focusing/wiki/Home)
 
 The program allows to simulate the propagation in the medium of beams in different approximations:
 * 2D-beams with only 1 spatial transversal coordinate `x`
 * 3D-beams in axisymmetric approximation with 1 radial transversal coordinate `r`
-* 3D-beam with 2 transversal coordinates `x` and `y`
+* 3D-beams with 2 transversal coordinates `x` and `y`
