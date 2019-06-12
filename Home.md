@@ -7,3 +7,5 @@ Welcome to the self-focusing wiki!
 **Scripts**:
 * [Process](https://github.com/VasilyevEvgeny/self-focusing/wiki/Process)
 * [Multimedia](https://github.com/VasilyevEvgeny/self-focusing/wiki/Multimedia)
+
+**Tests**:
