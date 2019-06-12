@@ -9,3 +9,6 @@ Welcome to the self-focusing wiki!
 * [Multimedia](https://github.com/VasilyevEvgeny/self-focusing/wiki/Multimedia)
 
 **Tests**:
+* [Diffraction](https://github.com/VasilyevEvgeny/self-focusing/wiki/Diffraction)
+* [Marburger](https://github.com/VasilyevEvgeny/self-focusing/wiki/Marburger)
+* [Vortex critical power](https://github.com/VasilyevEvgeny/self-focusing/wiki/Vortex_critical_power)
