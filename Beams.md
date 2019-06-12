@@ -11,7 +11,7 @@ In accordance with the above, the structure of classes of beams is organized as 
 
 Classes **Beam**, **Beam2D** and **Beam3D** are abstract, classes **BeamX**, **BeamR** and **BeamXY** can be directly instantiated.
 
-Depending on the class, the wave equation of beam propagation was solved in different ways. Diffraction of beam classes **BeamX** and **BeamR** was solved using sweep method. It should be noted that the presence of a phase singularity in the case of a 3D axisymmetric beam was taken into account by a special additive. Diffraction of beam class **BeamXY** was taken into account by the spectral method using the parallelized Fourier transform with library `pyfftw`.
+Depending on the class, the wave equation of beam propagation was solved in different ways. Diffraction of beam classes **BeamX** and **BeamR** was solved with sweep method. It should be noted that the presence of a phase singularity in the case of a 3D axisymmetric beam was considered by a special additive. Diffraction of beam class **BeamXY** was taken into account by the spectral method using the parallelized Fourier transform with library `pyfftw`.
 
 The program supports several types of initial conditions (see more details in [mathematical model](https://github.com/VasilyevEvgeny/self-focusing/blob/master/math_model/math_model.pdf)) depending on parameters `M` (degree of polynomial) and `m` (topological charge):
 * `M=0, m=0` - collimated Gaussian beam
