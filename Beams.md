@@ -13,3 +13,6 @@ Classes **Beam**, **Beam2D** and **Beam3D** are abstract, classes **BeamX**, **B
 
 The program supports several types of initial conditions (see more details in [mathematical model](https://github.com/VasilyevEvgeny/self-focusing/blob/master/math_model/math_model.pdf)) depending on parameters `M` (degree of polynomial) and `m` (topological charge):
 * `M=0, m=0` - Gaussian beam
+* `M=0, m>0` - not allowed!
+* `M>0, m=0` - ring beam
+* `M>0, m>0` - optical vortex
