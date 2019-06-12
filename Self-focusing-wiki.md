@@ -11,4 +11,4 @@ Welcome to the self-focusing wiki!
 **Tests**:
 * [Diffraction](https://github.com/VasilyevEvgeny/self-focusing/wiki/Diffraction)
 * [Marburger](https://github.com/VasilyevEvgeny/self-focusing/wiki/Marburger)
-* [Vortex critical power](https://github.com/VasilyevEvgeny/self-focusing/wiki/Vortex_critical_power)
+* [Vortex critical power](https://github.com/VasilyevEvgeny/self-focusing/wiki/Vortex-critical-power)
