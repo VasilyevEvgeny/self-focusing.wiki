@@ -4,5 +4,5 @@ In the program, when considering three-dimensional beams, accounting for complex
 
 | `variance=1, r_corr=10 microns`  |
 | :------------------------------: |
-| ![noise_example_1](https://github.com/VasilyevEvgeny/self-focusing/tree/master/resources/wiki/noise/gaussian_noise_var=1_r_corr=10.png)|
+| ![noise_example_1](resources/wiki/noise/gaussian_noise_var=1_r_corr=10.png)|
 | ![noise_example_2](https://github.com/VasilyevEvgeny/self-focusing/tree/master/resources/wiki/noise/gaussian_noise_var=2_r_corr=50.png)|
