@@ -2,6 +2,8 @@
 
 In the program, when considering three-dimensional beams, accounting for complex [multiplicative](https://en.wikipedia.org/wiki/Multiplicative_noise) [Gaussian noise](https://en.wikipedia.org/wiki/Gaussian_noise) is supported (see more details in [mathematical model](https://github.com/VasilyevEvgeny/self-focusing/blob/master/math_model/math_model.pdf)). In the initial condition, the complex noise is added in field amplitude with a certain percentage, which is described by the parameter `C`. If the parameter `C>0`, i.e. the noise contribution is present, then a picture is generated that describes the noise characteristics, namely it builds the real and imaginary parts of noise field, and also considers the [autocorrelation functions](https://en.wikipedia.org/wiki/Autocorrelation) averaged along each coordinate.
 
+![noise_example_1](resources/wiki/noise/gaussian_noise_var=1_r=10.png)
+
 | `variance=1, r_corr=10 microns`  |
 | :------------------------------: |
 | ![noise_example_1](resources/wiki/noise/gaussian_noise_var=1_r=10.png)|
