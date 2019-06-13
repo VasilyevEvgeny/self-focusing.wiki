@@ -15,6 +15,6 @@ Under the influence of noise, the initial intensity distribution can change dram
 
 The presence of Gaussian noise with different radius of correlation `r_corr` and different percentage contribution to the field `C` may lead to the following changes in the spatial intensity distribution:
 
-| `variance=1, r_corr=10 microns`  | `variance=1, r_corr=10 microns`  |
-| :------------------------------: | :------------------------------: |
-| ![C=1_r=10](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=10.png) | ![C=1_r=50](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=50.png)|
+| | `r_corr=10 microns`  | `r_corr=50 microns`  |
+|:-: | :------------------------------: | :------------------------------: |
+|`C=1%`| ![C=1_r=10](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=10.png) | ![C=1_r=50](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=50.png)|
