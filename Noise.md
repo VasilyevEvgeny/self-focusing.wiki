@@ -17,4 +17,4 @@ The presence of Gaussian noise with different radius of correlation `r_corr` and
 
 | | `r_corr=10 microns`  | `r_corr=50 microns`  |
 |:-: | :------------------------------: | :------------------------------: |
-|`**C=1%**`| ![C=1_r=10](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=10.png) | ![C=1_r=50](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=50.png)|
+|**`C=1%`**| ![C=1_r=10](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=10.png) | ![C=1_r=50](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=50.png)|
