@@ -9,3 +9,6 @@ In the program, when considering three-dimensional beams, accounting for complex
 | `variance=2, r_corr=50 microns`  |
 | :------------------------------: |
 | ![noise_example_2](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/gaussian_noise_var=2_r=50.png)|
+
+Under the influence of noise, the initial intensity distribution can change dramatically. Consider a Gaussian beam without noise:
+![gaussian_beam](https://github.com/VasilyevEvgeny/self-focusing/tree/master/resources/wiki/noise/C=0.png)
