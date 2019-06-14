@@ -2,7 +2,7 @@
 
 Scripts with a name starting with a 'process' are basic for understanding a typical program cycle. 
 
-Initially, a beam object is created, and the parameters for the beam class used are appropriate. If necessary, the object of complex Gaussian noise is also transmitted as one of the parameters, also with its own characteristics. Then a propagator object is created that describes the model itself, as well as many other related features, such as the criteria for stopping calculations, logging, visualization, etc. The actual propagation of the beam occurs when the function `<propagator_object>.propagate()` is called.
+Initially, a beam object is created, and the parameters for the beam class used are appropriate. If necessary, the object of complex noise is also transmitted as one of the parameters, also with its own characteristics. Then a propagator object is created that describes the model itself, as well as many other related features, such as the criteria for stopping calculations, logging, visualization, etc. The actual propagation of the beam occurs when the function `<propagator_object>.propagate()` is called.
 
 For the specified scripts to work correctly, it is necessary that the following arguments be passed to the command line:
 * `global_root_dir` - full path to the directory where the program results are stored in all modes of its operation
