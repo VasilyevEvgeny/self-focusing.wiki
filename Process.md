@@ -19,8 +19,8 @@ the folder named `global_results_dir_name` is created in the directory `global_r
 Inside the specified directory are created:
 * directory `beam` where the beam images will be stored at different distances along the direction of beam propagation
 * directory `track` where dependencies of the beam parameters on the track will be built
-* pdf-file `parameters.pdf` with initial parameters of the model
-* xlsx-file [`propagation.xlsx`](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/process/example_propagation.xlsx) with logs of dependence of beam parameters on distance along the direction of beam propagation
+* pdf-file `parameters.pdf` with initial parameters of the model ([example](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/process/example_parameters.pdf))
+* xlsx-file `propagation.xlsx` with logs of dependence of beam parameters on distance along the direction of beam propagation ([example](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/process/example_propagation.xlsx))
 * if a non-zero noise is present in the initial condition, that is, when a class `Beam3D` with a parameter `C>0` is used, then the picture `noise.png` with the generated noise characteristic is also saved.
 
 The above folder and file structure can be visualized as follows:
