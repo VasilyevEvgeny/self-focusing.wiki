@@ -7,3 +7,7 @@ To verify the correctness of the implementation of the Kerr nonlinearity, tests 
 def __marburger(p_rel):
     return 0.367 / sqrt((sqrt(p_rel) - 0.852)**2 - 0.0219)
 ```
+
+The formula was tested for Gaussian beams in `BeamR` and `BeamXY` classes. Test results are presented in the following graph:
+
+![example_marburger](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/marburger/example_marburger.png) 
