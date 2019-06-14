@@ -15,3 +15,9 @@ That is, after executing the following command:
 ```
 the folder named `global_results_dir_name` is created in the directory `global_root_dir` (if it was not there before), then a folder is created with the results of calculations for the current run, the name of which has the form:
 `<prefix>_<current_datetime>`
+
+Inside the specified directory are created:
+* directory `beam` where the beam images will be stored at different distances along the direction of beam propagation
+* directory `track` where dependencies of the beam parameters on the track will be built
+* pdf-file `parameters.pdf` with initial parameters of the model
+* xlsx-file `propagation.xlsx` with logs of dependence of beam parameters on distance along the direction of beam propagation
