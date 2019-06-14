@@ -1,1 +1,2 @@
-This page is about vortex critical power
+[<< Back to Home](https://github.com/VasilyevEvgeny/self-focusing/wiki/Home)
+
