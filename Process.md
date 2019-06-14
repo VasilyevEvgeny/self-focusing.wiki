@@ -22,7 +22,7 @@ Inside the specified directory are created:
 * pdf-file `parameters.pdf` with initial parameters of the model ([example](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/process/example_parameters.pdf))
 * xlsx-file `propagation.xlsx` with logs of dependence of beam parameters on distance along the direction of beam propagation ([example](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/process/example_propagation.xlsx))
 * if a non-zero noise is present in the initial condition, that is, when a class `Beam3D` with a parameter `C>0` is used, then the picture `noise.png` with the generated noise characteristic is also saved.
-* after the end of calculations, log file `times.log`, where the total execution time of each of the modules is calculated during the operation of the function `<propagator_object>.propagate()` ([example](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/process/example_times.log))
+* after the end of calculations, log file `times.log` is generated, where the total execution time of each of the modules is calculated during the operation of the function `<propagator_object>.propagate()` ([example](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/process/example_times.log))
 
 The above folder and file structure can be visualized as follows:
 
