@@ -11,10 +11,10 @@ This module tests the correct diffraction implementation for beams of different 
 ```
 The type of beam is controlled by the parameter `_p`: for `BeamX` -> `_p=0.5`, for `BeamR` and `BeamXY` -> `_p=1.0`. It is known that at the diffraction length the peak intensity of a two-dimensional Gaussian beam falls to the root from two times, and a three-dimensional Gaussian beam and an optical vortex - 2 times. Accordingly, the diffraction of the following beams was tested:
 
-|Beam type| Peak intensity decreases in `n` times|
-|:-------:|:------------------------------------:|
-|`BeamX`, Gaussian  | $\sqrt{2}$ |
-|`BeamR`, Gaussian  | `2` |
-|`BeamXY`, Gaussian  | `2` |
-|`BeamR`, optical vortex  | `2` |
-|`BeamXY`, optical vortex | `2` |
+|Beam class| Beam type | Peak intensity decreases in `n` times|
+|:-------:|:--------:|:----------------------------:|
+|`BeamX`| Gaussian  | `sqrt(2)` |
+|`BeamR`| Gaussian  | `2` |
+|`BeamXY`| Gaussian  | `2` |
+|`BeamR`| optical vortex  | `2` |
+|`BeamXY`| optical vortex | `2` |
