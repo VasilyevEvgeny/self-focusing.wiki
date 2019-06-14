@@ -19,8 +19,12 @@ The type of beam is controlled by the parameter `_p`: for `BeamX` -> `_p=0.5`, f
 |`BeamR`| optical vortex  | `2` |
 |`BeamXY`| optical vortex | `2` |
 
-At the end of the calculations, a picture was generated with the dependence of the peak intensity in units of the initial `I_max` (but not `I_0`) on the distance along propagation coordinate in units of the diffraction length `z_diff`. 
+At the end of the calculations, a picture was generated with the dependence of the peak intensity in units of the initial `I_max` (but not `I_0`) on the distance along propagation coordinate in units of the diffraction length `z_diff`. The results pictures take the forms:
 
-| Two-dimensional beam |
+| Two-dimensional Gaussian beam |
 |:--------------------:|
 | ![example_diffraction_2D](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/diffraction/example_diffraction_2D.png) |
+
+| Three-dimensional Gaussian and vortex beams |
+|:--------------------:|
+| ![example_diffraction_3D](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/diffraction/example_diffraction_3D.png) |
