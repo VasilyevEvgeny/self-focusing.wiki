@@ -1,1 +1,2 @@
-This page is about diffraction tests
+[<< Back to Home](https://github.com/VasilyevEvgeny/self-focusing/wiki/Home)
+
