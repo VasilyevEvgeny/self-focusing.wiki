@@ -1,2 +1,9 @@
 [<< Back to Home](https://github.com/VasilyevEvgeny/self-focusing/wiki/Home)
 
+To verify the correctness of the implementation of the Kerr nonlinearity, tests related to self-focusing of Gaussian beams were implemented. There is a Marburger formula, which describes the dependence of the self-focusing distance on the excess of the Gaussian beam above the critical power. The function that calculates this distance in the program is:
+
+```python
+@staticmethod
+def __marburger(p_rel):
+    return 0.367 / sqrt((sqrt(p_rel) - 0.852)**2 - 0.0219)
+```
