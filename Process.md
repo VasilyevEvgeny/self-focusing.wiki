@@ -8,3 +8,10 @@ For the specified scripts to work correctly, it is necessary that the following 
 * `global_root_dir` - full path to the directory where the program results are stored in all modes of its operation
 * `global_results_dir_name` - the name of the directory with the results of the program in all modes of its operation
 * `prefix` - line describing script operation
+
+That is, after executing the following command:
+```bash
+python3 --global_root_dir=<global_root_dir> --global_results_dir_name=<global_results_dir_name> --prefix=<prefix>
+```
+
+I.e. a folder named `global_results_dir_name` is created in the directory `global_root_dir` (if it was not there before), then a folder is created with the results of the calculations for the current run
