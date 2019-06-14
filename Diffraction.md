@@ -13,7 +13,7 @@ The type of beam is controlled by the parameter `_p`: for `BeamX` -> `_p=0.5`, f
 
 |Beam type| Peak intensity decreases in `n` times|
 |:-------:|:------------------------------------:|
-|`BeamX`, Gaussian  | `sqrt(2)` |
+|`BeamX`, Gaussian  | $\sqrt{2}$ |
 |`BeamR`, Gaussian  | `2` |
 |`BeamXY`, Gaussian  | `2` |
 |`BeamR`, optical vortex  | `2` |
