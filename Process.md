@@ -21,3 +21,4 @@ Inside the specified directory are created:
 * directory `track` where dependencies of the beam parameters on the track will be built
 * pdf-file `parameters.pdf` with initial parameters of the model
 * xlsx-file `propagation.xlsx` with logs of dependence of beam parameters on distance along the direction of beam propagation
+* if a non-zero noise is present in the initial condition, that is, when a class `Beam3D` with a parameter `C > 0` is used, then the picture `noise.png` with the generated noise characteristic is also saved.
