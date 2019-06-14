@@ -1,6 +1,6 @@
 [<< Back to Home](https://github.com/VasilyevEvgeny/self-focusing/wiki/Home)
 
-This module tests the correct diffraction implementation for beams of different approximations and different types. There is an analytical formula that describes the distribution of the complex amplitude of the beam during diffraction in space
+This module tests the correct diffraction implementation for beams of different approximations and different types. There is an analytical formula that describes the distribution of the complex amplitude of the beam during diffraction in space. This formula is applicable for both two-dimensional and three-dimensional beams. The type of beam is controlled by the parameter `_p`: for `BeamX` -> `_p=0.5`, `BeamR` and `BeamXY` -> `_p=1.0`
 
 ```python
     def __calculate_max_intensity(self, z, spatial_coord=0.0):
