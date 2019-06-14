@@ -9,7 +9,7 @@ This module tests the correctness of diffraction implementation for beams of dif
 
         return norm(a_0 * exp(1j * k_psi))**2
 ```
-The type of beam is controlled by the parameter `_p`: for `BeamX` -> `_p=0.5`, for `BeamR` and `BeamXY` -> `_p=1.0`. It is known that at the diffraction length the peak intensity of a two-dimensional Gaussian beam falls to the root from two times, and a three-dimensional Gaussian beam and an optical vortex - 2 times. Accordingly, the diffraction of the following beams was tested:
+The type of beam is controlled by the parameter `_p`: for `BeamX` -> `_p=0.5`, for `BeamR` and `BeamXY` -> `_p=1.0`. From the formula it follows that at the diffraction length the peak intensity of a two-dimensional Gaussian beam falls to the root from two times, and a three-dimensional Gaussian beam and an optical vortex - 2 times. Accordingly, the diffraction of the following beams was tested for the next beams:
 
 |Beam class| Beam type | On the diffraction length the peak intensity decreases in `n` times|
 |:-------:|:--------:|:----------------------------:|
