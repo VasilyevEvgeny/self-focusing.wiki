@@ -9,4 +9,4 @@ This module tests the correct diffraction implementation for beams of different 
 
         return norm(a_0 * exp(1j * k_psi))**2
 ```
-The type of beam is controlled by the parameter `_p`: for `BeamX` -> `_p=0.5`, `BeamR` and `BeamXY` -> `_p=1.0`
+The type of beam is controlled by the parameter `_p`: for `BeamX` -> `_p=0.5`, for `BeamR` and `BeamXY` -> `_p=1.0`
