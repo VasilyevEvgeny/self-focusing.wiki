@@ -1,1 +1,2 @@
-This page is about multimedia
+[<< Back to Home](https://github.com/VasilyevEvgeny/self-focusing/wiki/Home)
+
