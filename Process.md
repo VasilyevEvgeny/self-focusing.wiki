@@ -14,4 +14,4 @@ That is, after executing the following command:
 python3 --global_root_dir=<global_root_dir> --global_results_dir_name=<global_results_dir_name> --prefix=<prefix>
 ```
 the folder named `global_results_dir_name` is created in the directory `global_root_dir` (if it was not there before), then a folder is created with the results of calculations for the current run, the name of which has the form:
-`prefix` + '_<current_datetime>'
+`'<prefix>_<current_datetime>'`
