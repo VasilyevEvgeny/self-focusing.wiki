@@ -14,3 +14,9 @@ Example of visualization of a ring beam in different approximations and represen
 |`BeamXY`| ![xy_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/xy_profile.png) | ![xy_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/xy_flat.png)| ![xy_volume](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/xy_volume.png)|
 
 Such visual content as `title`, `ticks`, `labels` and `colorbar` can be removed by setting appropriate flags when plotting.
+
+The intensity in each figure can be both normalized to zero intensity `I_0`, and presented in TW/cm^2. The maximum intensity value can also be set rigidly, or correspond to the maximum in the current picture:
+
+|  1  |  2  |  3  |
+| :-: | :-: | :-: |
+|![1](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/1.png) | ![2](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/2.png) | ![3](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/3.png) 
