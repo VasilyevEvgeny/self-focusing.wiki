@@ -15,7 +15,7 @@ Example of visualization of a ring beam in different approximations and represen
 
 Such visual content as `title`, `ticks`, `labels` and `colorbar` can be removed by setting appropriate flags when plotting.
 
-The intensity in each figure can be both normalized to zero intensity `I_0`, and presented in TW/cm^2. The maximum intensity value can also be set rigidly, or correspond to the maximum in the current picture:
+The intensity in each figure can be normalized to zero intensity `I_0` or present in TW/cm^2. The maximum intensity value can be set rigidly, or correspond to the maximum in the current picture:
 
 |  1  |  2  |  3  |
 | :-: | :-: | :-: |
