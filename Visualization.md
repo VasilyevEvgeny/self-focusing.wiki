@@ -8,3 +8,9 @@ Example of visualization of a ring beam of different approximations in different
 | | **Profile** | **Flat** |
 | :-: | :--------: | :-------: |
 |`BeamX`|![x_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_profile.png)| ![x_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_flat.png)|
+
+
+| | `r_corr=10 microns`  | `r_corr=50 microns`  |
+|:-: | :------------------------------: | :------------------------------: |
+|**`C=1%`**| ![C=1_r=10](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=10.png) | ![C=1_r=50](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=1_var=1_r=50.png)|
+|**`C=3%`**| ![C=3_r=10](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=3_var=1_r=10.png) | ![C=3_r=50](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=3_var=1_r=50.png)|
