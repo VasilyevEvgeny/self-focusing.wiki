@@ -5,12 +5,8 @@ The visualization module contains a class `BeamVisualizer` that allows you to di
 * In flat
 * In volume
 Example of visualization of a ring beam of different approximations in different representations:
-| | **Profile** | **Flat** |
-| :-: | :--------: | :-------: |
-|`BeamX`|![x_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_profile.png)| ![x_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_flat.png)|
-
 
 | | **Profile**  | **Flat**  | **Volume**
 |:-: | :------------------------------: | :------------------------------: |  :------------------------------: |
-|`BeamX`| ![x_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_profile.png) | ![x_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_flat.png)| ![x_volume](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_volume.png)
-|`BeamR`| ![C=3_r=10](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=3_var=1_r=10.png) | ![C=3_r=50](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/noise/C=3_var=1_r=50.png)|
+|`BeamX`| ![x_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_profile.png) | ![x_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_flat.png)| ![x_volume](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_volume.png)|
+|`BeamR`| ![r_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/r_profile.png) | ![r_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/r_flat.png)| ![r_volume](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/r_volume.png)|
