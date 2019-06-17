@@ -7,5 +7,6 @@ The visualization module contains a class `BeamVisualizer` that allows you to di
 Example of visualization of a ring beam of different approximations in different representations:
 ||**Profile**|**Flat**|**Volume**|
 ||:--------:|:-------:|:--------:|
-|`BeamX`||||
-|`BeamX`||||
+|`BeamX`|![x_profile](https://github.com/VasilyevEvgeny/self-focusing/tree/master/resources/wiki/visualization/x_profile.png)|![x_flat](https://github.com/VasilyevEvgeny/self-focusing/tree/master/resources/wiki/visualization/x_flat.png)|![x_volume](https://github.com/VasilyevEvgeny/self-focusing/tree/master/resources/wiki/visualization/x_volume.png)|
+|`BeamR`||||
+|`BeamXY`||||
