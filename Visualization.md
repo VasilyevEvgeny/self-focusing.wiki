@@ -19,4 +19,6 @@ The intensity in each figure can be both normalized to zero intensity `I_0`, and
 
 |  1  |  2  |  3  |
 | :-: | :-: | :-: |
-|![1](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/1.png) | ![2](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/2.png) | ![3](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/3.png) 
+|![1](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/1.png) | ![2](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/2.png) | ![3](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/3.png) |
+|  4  |  5  |  6  |
+|![4](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/4.png) | ![5](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/5.png) | ![6](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/6.png) |
