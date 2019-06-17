@@ -5,6 +5,6 @@ The visualization module contains a class `BeamVisualizer` that allows you to di
 * In flat
 * In volume
 Example of visualization of a ring beam of different approximations in different representations:
-|2131 |**Profile** |**Flat**   |**Volume**  |
-| :-: | :--------: | :-------: | :--------: |
-|`BeamX`|![x_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_profile.png)| ![x_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_flat.png)| ![x_volume](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_volume.png)|
+|2131 |**Profile** |**Flat** |
+| :-: | :--------: | :-------: |
+|`BeamX`|![x_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_profile.png)| ![x_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/x_flat.png)|
