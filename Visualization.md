@@ -4,3 +4,8 @@ The visualization module contains a class `BeamVisualizer` that allows you to di
 * In profile
 * In flat
 * In volume
+Example of visualization of a ring beam of different approximations in different representations:
+||**Profile**|**Flat**|**Volume**|
+||:--------:|:-------:|:--------:|
+|`BeamX`||||
+|`BeamX`||||
