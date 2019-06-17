@@ -14,4 +14,3 @@ Welcome to the self-focusing wiki!
 * [Diffraction](https://github.com/VasilyevEvgeny/self-focusing/wiki/Diffraction)
 * [Marburger](https://github.com/VasilyevEvgeny/self-focusing/wiki/Marburger)
 * [Vortex critical power](https://github.com/VasilyevEvgeny/self-focusing/wiki/Vortex-critical-power)
-* [Gaussian noise](https://github.com/VasilyevEvgeny/self-focusing/wiki/Gaussian-noise)
