@@ -13,4 +13,4 @@ Example of visualization of a ring beam in different approximations and represen
 |`BeamR`| ![r_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/r_profile.png) | ![r_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/r_flat.png)| ![r_volume](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/r_volume.png)|
 |`BeamXY`| ![xy_profile](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/xy_profile.png) | ![xy_flat](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/xy_flat.png)| ![xy_volume](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/visualization/xy_volume.png)|
 
-Such visual content as `title`, `ticks` `labels` and `colorbar` can be removed by setting appropriate flags when plotting.
+Such visual content as `title`, `ticks`, `labels` and `colorbar` can be removed by setting appropriate flags when plotting.
