@@ -7,8 +7,6 @@ The module is designed to create animations and video propagation of laser beams
 It is assumed that a separate class is created to create the next demonstration, which is inherited from the class `MultimediaBase`. In this child class, the method `_get_data` in which the matrix of calculation results is organized is redefined.
 
 Examples of demonstrations created using the module `Multimedia`:
-* Two-dimensional beam  in 3 different representations
-
-[![beams_x_video](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/beams_x_screenshot.png)](https://www.youtube.com/watch?v=aKNSuox60rs)
+* Two-dimensional beam  in 3 different representations ([video](https://www.youtube.com/watch?v=aKNSuox60rs))
 
 ![beams_x](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/beams_x.gif)
