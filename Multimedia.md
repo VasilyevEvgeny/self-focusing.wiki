@@ -4,4 +4,9 @@ The module is designed to create animations and video propagation of laser beams
 
 ![folders_multidir](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/folders_multidir.png)
 
+It is assumed that a separate class is created to create the next demonstration, which is inherited from the class `MultimediaBase`. In this child class, the method `_get_data` in which the matrix of calculation results is organized is redefined.
+
+Examples of demonstrations created using the module `Multimedia`:
+* Two-dimensional beam  in 3 different representations
+
 ![beams_x](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/beams_x.gif)
