@@ -10,3 +10,7 @@ Examples of demonstrations created using the module `Multimedia`:
 * Two-dimensional beam  in 3 different representations ([video](https://www.youtube.com/watch?v=aKNSuox60rs))
 
 ![beams_x](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/beams_x.gif)
+
+* Vortices with different noise percent and correlation radii ([video](https://www.youtube.com/watch?v=ncmSq1Ks-R8))
+
+![vortices](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/vortices.gif)
