@@ -9,4 +9,6 @@ It is assumed that a separate class is created to create the next demonstration,
 Examples of demonstrations created using the module `Multimedia`:
 * Two-dimensional beam  in 3 different representations
 
+[![beams_x_video](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/beams_x_screenshot.png)](https://www.youtube.com/watch?v=aKNSuox60rs)
+
 ![beams_x](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/beams_x.gif)
