@@ -26,3 +26,8 @@ Examples of demonstrations created using the module `Multimedia`:
 * Vortices with different noise percent and correlation radii ([video](https://www.youtube.com/watch?v=ncmSq1Ks-R8))
 
 ![vortices](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/vortices.gif)
+
+- - -
+* Optical vortex with noise ([video](https://youtu.be/k1UzcwngiCg))
+
+![vortex_noise](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/vortex_noise.gif)
