@@ -7,7 +7,7 @@ The module is designed to create animations and video propagation of laser beams
 It is assumed that a separate class is created to create the next demonstration, which is inherited from the class `MultimediaBase`. In this child class, the method `_get_data` in which the matrix of calculation results is organized is redefined.
 
 Examples of demonstrations created using the module `Multimedia`:
-* Diffraction of 3 beams ([video](https://youtu.be/wHaSqcMstgM))
+* Diffraction of 3 beams ([video](https://youtu.be/sF7NkidtynY))
 
 ![diffraction](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/diffraction.gif)
 
