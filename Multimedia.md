@@ -11,7 +11,7 @@ Examples of demonstrations created using the module `Multimedia`:
 
 ![beams_x](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/beams_x.gif)
 
-* Gaussian beam, ring beam with `M=1` and vortex beam with `M=m=1` ([video](https://www.youtube.com/watch?v=aKNSuox60rs))
+* Gaussian beam, ring beam with `M=1` and vortex beam with `M=m=1` ([video](https://www.youtube.com/watch?v=87AuYuy9Zlo))
 
 ![beams_r](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/multimedia/beams_r.gif)
 
