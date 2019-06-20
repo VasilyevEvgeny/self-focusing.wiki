@@ -9,3 +9,8 @@ def calculate_p_vortex(m, p_gauss):
     return p_gauss * 2**(2 * m + 1) * gamma(m + 1) * gamma(m + 2) / (2 * gamma(2 * m + 1))
 ```
 
+This test module was implemented to verify the specified formula. For a number of topological charges `m`, the critical self-focusing power of the beam `p_v` in units of gaussian self-focusing power is found numerically. For this purpose, the nature of self-action is investigated in the vicinity of the power values given by the indicated formula. The smallest power at which for the distance of calculations the peak intensity reached a value which is considered sufficient is considered critical power. For each topological charge, a graph of peak intensity dependence on a path was generated at different critical power exceeding. The black thick line highlighted the critical power of self-focusing according to the analytical formula:
+|**m=1**|**m=2**|
+|:---:|:---:|
+
+
