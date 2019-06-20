@@ -16,3 +16,6 @@ This test module was implemented to verify the specified formula. For a number o
 |![m=1](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/i_max(z)_m=1.png)|![m=2](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/i_max(z)_m=2.png)|
 |**m=3**|**m=4**|
 |![m=3](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/i_max(z)_m=3.png)|![m=4](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/i_max(z)_m=4.png)|
+
+Then, a graph was plotted of the obtained numerically critical powers of vortices with different topological charges in units of critical powers according to an analytical formula. In the case of a perfect match between the numerical experiment and the analytics, the points corresponding to the calculations should lie on the horizontal line with the ordinate equal to 1. However, in reality there is some deviation, which is approximated by polynomial regression of degree 2. The corresponding regression coefficients are given in the legend of the graph.
+![vortex_critical_power_r](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/vortex_critical_power_r.png)
