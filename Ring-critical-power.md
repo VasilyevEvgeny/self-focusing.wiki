@@ -6,7 +6,7 @@ For the selected degrees `M`, self-focusing is simulated with different exceedan
 
 |**m=1**|**m=2**|
 |:---:|:---:|
-|![m=1](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/i_max(z)_m=1.png)|![m=2](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/i_max(z)_m=2.png)|
+|![M=1](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/ring_critical_power/i_max(z)_M=1.png)|![m=2](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/i_max(z)_m=2.png)|
 |**m=3**|**m=4**|
 |![m=3](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/i_max(z)_m=3.png)|![m=4](https://github.com/VasilyevEvgeny/self-focusing/blob/master/resources/wiki/vortex_critical_power/i_max(z)_m=4.png)|
 
